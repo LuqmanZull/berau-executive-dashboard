@@ -1,0 +1,28 @@
+# Dependencies
+node_modules/
+
+# Vite production build
+dist/
+
+# Environment variables
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Log files
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# VS Code local configuration
+.vscode/
+
+# TypeScript build information
+*.tsbuildinfo
